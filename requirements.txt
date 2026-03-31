@@ -1,0 +1,11 @@
+langchain>=0.1.0
+langchain-openai
+langchain-community
+langchain-experimental
+openai
+psycopg2-binary
+python-dotenv
+SQLAlchemy
+fastapi
+uvicorn
+confluent-kafka

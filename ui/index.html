@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Data Auditor</title>
+    <!-- Use Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>Auditor AI</h1>
+            </div>
+            <ul class="nav-links">
+                <li id="nav-live-feed" class="active">Live Feed</li>
+                <li id="nav-summary">Problem Summary</li>
+                <li id="nav-settings">Settings</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header>
+                <h2 id="main-header-title">Live Event Feed</h2>
+                <div class="header-actions">
+                    <button id="refresh-btn" class="btn primary">Pause Feed</button>
+                </div>
+            </header>
+
+            <div id="live-feed-view" class="feed-container">
+                <div id="alerts-list" class="alerts-list">
+                    <!-- Alerts will be injected here by JS -->
+                </div>
+            </div>
+
+            <div id="summary-view" class="feed-container hidden">
+                <div id="summary-list" class="alerts-list">
+                    <!-- Accordions will be injected here by JS -->
+                </div>
+            </div>
+        </main>
+
+        <!-- System Status Panel -->
+        <aside class="system-status">
+            <h3>System Status</h3>
+            
+            <div class="status-card glow-green">
+                <div class="status-header">
+                    <div class="status-indicator"></div>
+                    <h4>FastAPI Serv.</h4>
+                </div>
+                <p>8000 (Ingestion)</p>
+            </div>
+
+            <div class="status-card glow-blue">
+                <div class="status-header">
+                    <div class="status-indicator"></div>
+                    <h4>Kafka Broker</h4>
+                </div>
+                <p>events-topic: active</p>
+            </div>
+
+            <div class="status-card glow-purple">
+                <div class="status-header">
+                    <div class="status-indicator"></div>
+                    <h4>Agents Online</h4>
+                </div>
+                <p>LangChain Swarm</p>
+            </div>
+
+            <div class="status-card glow-red">
+                <div class="status-header">
+                    <div class="status-indicator"></div>
+                    <h4>Classifier</h4>
+                </div>
+                <p>Background Polling</p>
+            </div>
+
+        </aside>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
